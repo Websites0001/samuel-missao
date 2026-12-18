@@ -1,0 +1,8 @@
+.env
+.env.*
+*.key
+*.pem
+cakto-ofertas.json
+backups/
+.DS_Store
+Thumbs.db
